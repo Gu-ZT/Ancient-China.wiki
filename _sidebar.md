@@ -1,1 +1,1 @@
-开发者手册
+## [**开发者手册**](https://github.com/Gu-ZT/Ancient-China/wiki/Developer)
